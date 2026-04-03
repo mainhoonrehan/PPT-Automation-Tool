@@ -1,5 +1,5 @@
 {
-  "name": "MCQ to PPT Converter",
-  "description": "Convert bulk MCQ text into professional PowerPoint presentations using AI.",
+  "name": "PPT Automation Tool",
+  "description": "A professional tool to automate the conversion of MCQs into PowerPoint presentations with interactive layout editing.",
   "requestFramePermissions": []
 }

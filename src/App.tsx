@@ -292,7 +292,7 @@ export default function App() {
               <FileText size={28} />
             </div>
             <div>
-              <h1 className="text-2xl font-bold tracking-tight text-gray-900">MCQ to PPT Studio</h1>
+              <h1 className="text-2xl font-bold tracking-tight text-gray-900">PPT Automation Tool</h1>
               <p className="text-sm text-gray-500">Interactive Visual Editor & AI Converter</p>
             </div>
           </div>
