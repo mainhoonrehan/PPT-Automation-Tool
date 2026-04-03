@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&display=swap');
+
+@font-face {
+  font-family: 'Jameel Noori Nastaleeq';
+  src: url('https://cdn.jsdelivr.net/gh/Suhail-Abbas/Urdu-Fonts@master/Jameel-Noori-Nastaleeq.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Adobe Devanagari';
+  src: url('https://cdn.jsdelivr.net/gh/Suhail-Abbas/Urdu-Fonts@master/Adobe-Devanagari-Regular.ttf') format('truetype');
+  font-display: swap;
+}
